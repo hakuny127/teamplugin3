@@ -1,0 +1,16 @@
+name: TeamPlugin
+version: '${project.version}'
+main: com.kaiser.teamplugin.TeamPlugin
+api-version: '1.21'
+softdepend: [packetevents]
+description: 통합 Dialog 팀 패널, OP 타 팀 채팅 전송, OP 전용 Anti-Xray 해제, 정보 유지 적 머리 & 만회 나침반, 딥 OP 팀 관리, 원거리 스폰 & 월드보더
+
+commands:
+  team:
+    description: 통합 팀 패널 및 팀/월드 관리 명령어
+    aliases: [팀, t]
+    usage: /team [panel|settings|admin|world|border|spawn|spread|forcedelete|forcemove|random|resetall|tcsend|tcset|antixray|combatlog|givehead|status|version|create|invite|accept|deny|request|requests|reqaccept|reqdeny|max|rename|color|lock|unlock|ff|kick|transfer|list|compass|ping|chat|esp|op|headdrop|serverlock|leave|disband|help]
+  tc:
+    description: 팀 전용 채팅 전환, 한 줄 전송 또는 (OP) @팀이름 원격 전송
+    aliases: [팀채팅, teamchat]
+    usage: /tc [@팀이름] [메시지]
